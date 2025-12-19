@@ -1,6 +1,6 @@
 const {Sequelize} = require('sequelize')
 
-const sequelize = new Sequelize ('toughts2', 'root','91195154',{
+const sequelize = new Sequelize ('toughts2', 'root','',{
     host: 'localhost',
     dialect: 'mysql',
 })
@@ -9,5 +9,6 @@ try{
 }catch (err){
     console.log(`Não foi possivel conctar erro: ${err}`)
 }
+
 
 module.exports = sequelize
